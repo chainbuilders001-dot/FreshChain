@@ -1,0 +1,46 @@
+{
+  "rules": {
+    "orders": {
+      ".read": "auth != null",
+      "$orderId": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        ".validate": "newData.hasChildren(['orderId', 'consumerId', 'farmerId', 'status', 'totalAmount', 'escrowStatus'])",
+        "status": {
+          ".validate": "newData.val() == 'pending' || newData.val() == 'ready_for_pickup' || newData.val() == 'in_transit' || newData.val() == 'delivered' || newData.val() == 'cancelled'"
+        },
+        "escrowStatus": {
+          ".validate": "newData.val() == 'funded' || newData.val() == 'held' || newData.val() == 'released' || newData.val() == 'refunded'"
+        },
+        "totalAmount": {
+          ".validate": "newData.isNumber() && newData.val() >= 0"
+        }
+      }
+    },
+    "riders": {
+      ".read": "auth != null",
+      "$riderId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "rider_assignments": {
+      "$riderId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "wallets": {
+      "$farmerId": {
+        ".read": "auth != null && (auth.uid == $farmerId || auth.uid != null)",
+        ".write": "auth != null"
+      }
+    },
+    "wallet_transactions": {
+      "$farmerId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    }
+  }
+}
