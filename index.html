@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>FreshChain - AI-Powered Agricultural Ecosystem</title>
+    <link rel="icon" type="image/png" href="/app/favicon.png.png" />
+    <link rel="apple-touch-icon" href="/app/favicon.png.png" />
+    <script>
+      // Gracefully silence benign iframe WebSocket/HMR disconnection warnings
+      window.addEventListener('unhandledrejection', function(event) {
+        var reasonStr = event.reason ? String(event.reason.message || event.reason) : '';
+        if (
+          reasonStr.includes('WebSocket') || 
+          reasonStr.includes('websocket') || 
+          reasonStr.includes('HMR') ||
+          reasonStr.includes('clerk') ||
+          reasonStr.includes('Clerk')
+        ) {
+          event.preventDefault();
+        }
+      });
+      window.addEventListener('error', function(event) {
+        var msg = event.message || '';
+        // Suppress benign WebSocket/HMR/Clerk/cross-origin "Script error."
+        if (
+          msg === 'Script error.' || 
+          msg.includes('WebSocket') || 
+          msg.includes('websocket') || 
+          msg.includes('HMR') ||
+          msg.includes('clerk') ||
+          msg.includes('Clerk') ||
+          !event.filename
+        ) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      }, true);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

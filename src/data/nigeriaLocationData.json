@@ -1,0 +1,598 @@
+[
+  {
+    "country": "Nigeria",
+    "states": [
+      {
+        "state": "Abia",
+        "centerCoordinates": { "lat": 5.5249, "lng": 7.4898 },
+        "lgas": [
+          { "name": "Umuahia", "lat": 5.5262, "lng": 7.4896 },
+          { "name": "Aba", "lat": 5.1054, "lng": 7.3502 },
+          { "name": "Ohafia", "lat": 5.6183, "lng": 7.8247 },
+          { "name": "Arochukwu", "lat": 5.3941, "lng": 7.9137 },
+          { "name": "Bende", "lat": 5.5601, "lng": 7.6375 },
+          { "name": "Abiriba", "lat": 5.6983, "lng": 7.7281 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Umuahia Main Market", "lat": 5.5292, "lng": 7.4851 },
+          { "name": "Aba Ariaria Market", "lat": 5.1120, "lng": 7.3480 }
+        ]
+      },
+      {
+        "state": "Abuja",
+        "centerCoordinates": { "lat": 9.0765, "lng": 7.3986 },
+        "lgas": [
+          { "name": "Garki", "lat": 9.0232, "lng": 7.4841 },
+          { "name": "Wuse", "lat": 9.0664, "lng": 7.4570 },
+          { "name": "Maitama", "lat": 9.0883, "lng": 7.4988 },
+          { "name": "Gwagwalada", "lat": 8.9515, "lng": 7.0765 },
+          { "name": "Kuje", "lat": 8.8794, "lng": 7.2275 },
+          { "name": "Bwari", "lat": 9.2858, "lng": 7.3824 },
+          { "name": "Abaji", "lat": 8.4735, "lng": 6.9612 },
+          { "name": "Nyanya", "lat": 9.0289, "lng": 7.5614 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Wuse Market Hub", "lat": 9.0680, "lng": 7.4550 },
+          { "name": "Garki Model Market", "lat": 9.0210, "lng": 7.4810 }
+        ]
+      },
+      {
+        "state": "Adamawa",
+        "centerCoordinates": { "lat": 9.3265, "lng": 12.3984 },
+        "lgas": [
+          { "name": "Yola", "lat": 9.2035, "lng": 12.4954 },
+          { "name": "Mubi", "lat": 10.2676, "lng": 13.2644 },
+          { "name": "Jimeta", "lat": 9.2718, "lng": 12.4439 },
+          { "name": "Numan", "lat": 9.4583, "lng": 12.0333 },
+          { "name": "Ganye", "lat": 8.4351, "lng": 11.8419 },
+          { "name": "Michika", "lat": 10.6192, "lng": 13.3853 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Yola Main Market", "lat": 9.2080, "lng": 12.4900 },
+          { "name": "Jimeta Hub", "lat": 9.2750, "lng": 12.4400 }
+        ]
+      },
+      {
+        "state": "Akwa Ibom",
+        "centerCoordinates": { "lat": 5.0333, "lng": 7.9167 },
+        "lgas": [
+          { "name": "Uyo", "lat": 5.0333, "lng": 7.9167 },
+          { "name": "Eket", "lat": 4.6433, "lng": 7.9254 },
+          { "name": "Ikot Ekpene", "lat": 5.1804, "lng": 7.7148 },
+          { "name": "Oron", "lat": 4.8239, "lng": 8.2341 },
+          { "name": "Ikot Abasi", "lat": 4.5681, "lng": 7.5684 },
+          { "name": "Abak", "lat": 4.9815, "lng": 7.7884 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Uyo Itam Market", "lat": 5.0410, "lng": 7.9100 },
+          { "name": "Eket Market Hub", "lat": 4.6480, "lng": 7.9200 }
+        ]
+      },
+      {
+        "state": "Anambra",
+        "centerCoordinates": { "lat": 6.2106, "lng": 7.0698 },
+        "lgas": [
+          { "name": "Awka", "lat": 6.2106, "lng": 7.0698 },
+          { "name": "Onitsha", "lat": 6.1413, "lng": 6.7864 },
+          { "name": "Nnewi", "lat": 6.0151, "lng": 6.9137 },
+          { "name": "Ekwulobia", "lat": 6.0249, "lng": 7.0815 },
+          { "name": "Obosi", "lat": 6.1132, "lng": 6.8281 },
+          { "name": "Ihiala", "lat": 5.8546, "lng": 6.8584 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Onitsha Main Market", "lat": 6.1450, "lng": 6.7820 },
+          { "name": "Awka Eke Market", "lat": 6.2150, "lng": 7.0620 }
+        ]
+      },
+      {
+        "state": "Bauchi",
+        "centerCoordinates": { "lat": 10.3158, "lng": 9.8442 },
+        "lgas": [
+          { "name": "Bauchi", "lat": 10.3158, "lng": 9.8442 },
+          { "name": "Azare", "lat": 11.6747, "lng": 10.1912 },
+          { "name": "Misau", "lat": 11.3121, "lng": 10.4682 },
+          { "name": "Jama'are", "lat": 11.6375, "lng": 9.9324 },
+          { "name": "Katagum", "lat": 11.2819, "lng": 10.2581 },
+          { "name": "Ning", "lat": 11.0821, "lng": 9.5583 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Bauchi Central Market", "lat": 10.3180, "lng": 9.8400 },
+          { "name": "Azare Hub", "lat": 11.6780, "lng": 10.1900 }
+        ]
+      },
+      {
+        "state": "Bayelsa",
+        "centerCoordinates": { "lat": 4.7500, "lng": 6.2500 },
+        "lgas": [
+          { "name": "Yenagoa", "lat": 4.9267, "lng": 6.2633 },
+          { "name": "Brass", "lat": 4.3167, "lng": 6.2333 },
+          { "name": "Ogbia", "lat": 4.7833, "lng": 6.3167 },
+          { "name": "Sagbama", "lat": 5.0833, "lng": 6.1833 },
+          { "name": "Amassoma", "lat": 4.9667, "lng": 6.1333 },
+          { "name": "Ekeremor", "lat": 5.0333, "lng": 5.7833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Swali Market Yenagoa", "lat": 4.9220, "lng": 6.2610 },
+          { "name": "Tombia Hub", "lat": 4.9350, "lng": 6.2580 }
+        ]
+      },
+      {
+        "state": "Benue",
+        "centerCoordinates": { "lat": 7.3333, "lng": 8.7500 },
+        "lgas": [
+          { "name": "Makurdi", "lat": 7.7322, "lng": 8.5214 },
+          { "name": "Otukpo", "lat": 7.1915, "lng": 8.1324 },
+          { "name": "Gboko", "lat": 7.3249, "lng": 8.9951 },
+          { "name": "Katsina-Ala", "lat": 7.1651, "lng": 9.2843 },
+          { "name": "Adoka", "lat": 7.3167, "lng": 7.9833 },
+          { "name": "Vandeikya", "lat": 6.7584, "lng": 9.0612 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Wurukum Market", "lat": 7.7380, "lng": 8.5280 },
+          { "name": "Gboko Modern Market", "lat": 7.3280, "lng": 8.9910 }
+        ]
+      },
+      {
+        "state": "Borno",
+        "centerCoordinates": { "lat": 11.5000, "lng": 13.0000 },
+        "lgas": [
+          { "name": "Maiduguri", "lat": 11.8333, "lng": 13.1500 },
+          { "name": "Biu", "lat": 10.6120, "lng": 12.1946 },
+          { "name": "Bama", "lat": 11.5181, "lng": 13.6843 },
+          { "name": "Gwoza", "lat": 11.0821, "lng": 13.6951 },
+          { "name": "Monguno", "lat": 12.6734, "lng": 13.6110 },
+          { "name": "Damboa", "lat": 11.1549, "lng": 12.7543 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Monday Market Maiduguri", "lat": 11.8380, "lng": 13.1550 },
+          { "name": "Biu Agro Hub", "lat": 10.6150, "lng": 12.1910 }
+        ]
+      },
+      {
+        "state": "Cross River",
+        "centerCoordinates": { "lat": 5.7500, "lng": 8.5000 },
+        "lgas": [
+          { "name": "Calabar", "lat": 4.9757, "lng": 8.3417 },
+          { "name": "Ogoja", "lat": 6.6549, "lng": 8.7981 },
+          { "name": "Ikom", "lat": 5.9617, "lng": 8.7210 },
+          { "name": "Obudu", "lat": 6.6675, "lng": 9.1651 },
+          { "name": "Ugep", "lat": 5.8081, "lng": 8.0815 },
+          { "name": "Akamkpa", "lat": 5.3167, "lng": 8.3333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Watt Market Calabar", "lat": 4.9780, "lng": 8.3440 },
+          { "name": "Ikom Cocoa Hub", "lat": 5.9650, "lng": 8.7250 }
+        ]
+      },
+      {
+        "state": "Delta",
+        "centerCoordinates": { "lat": 5.7049, "lng": 5.9324 },
+        "lgas": [
+          { "name": "Asaba", "lat": 6.1983, "lng": 6.7219 },
+          { "name": "Warri", "lat": 5.5167, "lng": 5.7500 },
+          { "name": "Sapele", "lat": 5.9000, "lng": 5.6667 },
+          { "name": "Ughelli", "lat": 5.4833, "lng": 6.0000 },
+          { "name": "Agbor", "lat": 6.2500, "lng": 6.1833 },
+          { "name": "Oghara", "lat": 5.9333, "lng": 5.6667 },
+          { "name": "Kwale", "lat": 5.7000, "lng": 6.4333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Asaba Ogbeogonogo Market", "lat": 6.1950, "lng": 6.7250 },
+          { "name": "Warri Central Market", "lat": 5.5120, "lng": 5.7550 }
+        ]
+      },
+      {
+        "state": "Ebonyi",
+        "centerCoordinates": { "lat": 6.2500, "lng": 8.0833 },
+        "lgas": [
+          { "name": "Abakaliki", "lat": 6.3241, "lng": 8.1137 },
+          { "name": "Afikpo", "lat": 5.8943, "lng": 7.9375 },
+          { "name": "Onueke", "lat": 6.1333, "lng": 8.0167 },
+          { "name": "Ishieke", "lat": 6.3983, "lng": 8.1351 },
+          { "name": "Uburu", "lat": 6.0500, "lng": 7.7833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Abakpa Market Abakaliki", "lat": 6.3210, "lng": 8.1150 },
+          { "name": "Afikpo Regional Hub", "lat": 5.8910, "lng": 7.9320 }
+        ]
+      },
+      {
+        "state": "Edo",
+        "centerCoordinates": { "lat": 6.5000, "lng": 6.0000 },
+        "lgas": [
+          { "name": "Benin City", "lat": 6.3350, "lng": 5.6030 },
+          { "name": "Uromi", "lat": 6.7119, "lng": 6.3249 },
+          { "name": "Auchi", "lat": 7.0664, "lng": 6.2654 },
+          { "name": "Ekpoma", "lat": 6.7410, "lng": 6.0775 },
+          { "name": "Sabongida-Ora", "lat": 6.9000, "lng": 5.9667 },
+          { "name": "Igarra", "lat": 7.2884, "lng": 6.1612 }
+        ],
+        "cities_and_hubs": [
+          { "name": "New Benin Market", "lat": 6.3400, "lng": 5.6080 },
+          { "name": "Ekpoma Market Hub", "lat": 6.7450, "lng": 6.0710 }
+        ]
+      },
+      {
+        "state": "Ekiti",
+        "centerCoordinates": { "lat": 7.6667, "lng": 5.2500 },
+        "lgas": [
+          { "name": "Ado Ekiti", "lat": 7.6214, "lng": 5.2215 },
+          { "name": "Ikere Ekiti", "lat": 7.5015, "lng": 5.2341 },
+          { "name": "Oye Ekiti", "lat": 7.7981, "lng": 5.3412 },
+          { "name": "Aramoko Ekiti", "lat": 7.6289, "lng": 5.0112 },
+          { "name": "Efon Alaaye", "lat": 7.5833, "lng": 4.9167 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Oja Bisi Ado-Ekiti", "lat": 7.6250, "lng": 5.2250 },
+          { "name": "Ikere Central Hub", "lat": 7.5050, "lng": 5.2300 }
+        ]
+      },
+      {
+        "state": "Enugu",
+        "centerCoordinates": { "lat": 6.4584, "lng": 7.5083 },
+        "lgas": [
+          { "name": "Enugu North", "lat": 6.4449, "lng": 7.4898 },
+          { "name": "Nsukka", "lat": 6.8561, "lng": 7.3958 },
+          { "name": "Oji River", "lat": 6.1667, "lng": 7.2667 },
+          { "name": "Udi", "lat": 6.3167, "lng": 7.4333 },
+          { "name": "Awgu", "lat": 6.0667, "lng": 7.4833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Ogbete Main Market", "lat": 6.4389, "lng": 7.4856 },
+          { "name": "Nsukka Agro Hub", "lat": 6.8612, "lng": 7.4024 }
+        ]
+      },
+      {
+        "state": "Gombe",
+        "centerCoordinates": { "lat": 10.2500, "lng": 11.1667 },
+        "lgas": [
+          { "name": "Gombe", "lat": 10.2897, "lng": 11.1673 },
+          { "name": "Kaltungo", "lat": 9.8167, "lng": 11.3000 },
+          { "name": "Billiri", "lat": 9.8667, "lng": 11.2167 },
+          { "name": "Dukku", "lat": 10.8239, "lng": 10.7715 },
+          { "name": "Nafada", "lat": 11.0946, "lng": 11.3289 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Gombe Main Market", "lat": 10.2850, "lng": 11.1620 },
+          { "name": "Kaltungo Central Hub", "lat": 9.8120, "lng": 11.3050 }
+        ]
+      },
+      {
+        "state": "Imo",
+        "centerCoordinates": { "lat": 5.4833, "lng": 7.0333 },
+        "lgas": [
+          { "name": "Owerri", "lat": 5.4833, "lng": 7.0333 },
+          { "name": "Orlu", "lat": 5.7951, "lng": 7.0421 },
+          { "name": "Okigwe", "lat": 5.8333, "lng": 7.2667 },
+          { "name": "Mgbidi", "lat": 5.7333, "lng": 6.8833 },
+          { "name": "Oguta", "lat": 5.7167, "lng": 6.8167 },
+          { "name": "Anara", "lat": 5.6833, "lng": 7.1500 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Douglas Market Owerri", "lat": 5.4850, "lng": 7.0350 },
+          { "name": "Orlu Main Market Hub", "lat": 5.7910, "lng": 7.0450 }
+        ]
+      },
+      {
+        "state": "Jigawa",
+        "centerCoordinates": { "lat": 12.0000, "lng": 9.7500 },
+        "lgas": [
+          { "name": "Dutse", "lat": 11.7594, "lng": 9.3389 },
+          { "name": "Hadejia", "lat": 12.4506, "lng": 10.0439 },
+          { "name": "Kazaure", "lat": 12.6486, "lng": 8.4110 },
+          { "name": "Gumel", "lat": 12.6269, "lng": 9.3889 },
+          { "name": "Ringim", "lat": 12.1500, "lng": 9.1667 },
+          { "name": "Birnin Kudu", "lat": 11.4500, "lng": 9.4833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Dutse New Market", "lat": 11.7610, "lng": 9.3350 },
+          { "name": "Hadejia Grain Market", "lat": 12.4550, "lng": 10.0400 }
+        ]
+      },
+      {
+        "state": "Kaduna",
+        "centerCoordinates": { "lat": 10.5105, "lng": 7.4165 },
+        "lgas": [
+          { "name": "Kaduna", "lat": 10.5105, "lng": 7.4165 },
+          { "name": "Zaria", "lat": 11.0667, "lng": 7.7000 },
+          { "name": "Kafanchan", "lat": 9.5843, "lng": 8.2815 },
+          { "name": "Kagoro", "lat": 9.6012, "lng": 8.3843 },
+          { "name": "Saminaka", "lat": 10.4112, "lng": 8.6812 },
+          { "name": "Birnin Gwari", "lat": 10.6584, "lng": 6.9612 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Kaduna Central Market", "lat": 10.5150, "lng": 7.4120 },
+          { "name": "Zaria Sabon Gari Market", "lat": 11.0710, "lng": 7.7050 }
+        ]
+      },
+      {
+        "state": "Kano",
+        "centerCoordinates": { "lat": 12.0022, "lng": 8.5920 },
+        "lgas": [
+          { "name": "Fagge", "lat": 12.0163, "lng": 8.5283 },
+          { "name": "Dambatta", "lat": 12.4333, "lng": 8.5167 },
+          { "name": "Gwarzo", "lat": 11.9167, "lng": 7.9333 },
+          { "name": "Wudil", "lat": 11.8086, "lng": 8.8415 },
+          { "name": "Bichi", "lat": 12.2333, "lng": 8.2333 },
+          { "name": "Rano", "lat": 11.5583, "lng": 8.5824 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Dawanau Market", "lat": 12.0734, "lng": 8.4412 },
+          { "name": "Kano Central Hub", "lat": 12.0000, "lng": 8.5167 }
+        ]
+      },
+      {
+        "state": "Katsina",
+        "centerCoordinates": { "lat": 12.9833, "lng": 7.6000 },
+        "lgas": [
+          { "name": "Katsina", "lat": 12.9833, "lng": 7.6000 },
+          { "name": "Daura", "lat": 13.0333, "lng": 8.3167 },
+          { "name": "Funtua", "lat": 11.5167, "lng": 7.3167 },
+          { "name": "Malumfashi", "lat": 11.7833, "lng": 7.6167 },
+          { "name": "Mani", "lat": 12.8667, "lng": 7.8667 },
+          { "name": "Kankia", "lat": 12.5500, "lng": 7.8333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Katsina Central Market", "lat": 12.9850, "lng": 7.6050 },
+          { "name": "Funtua Grain Market", "lat": 11.5210, "lng": 7.3120 }
+        ]
+      },
+      {
+        "state": "Kebbi",
+        "centerCoordinates": { "lat": 11.5000, "lng": 4.0000 },
+        "lgas": [
+          { "name": "Birnin Kebbi", "lat": 12.4539, "lng": 4.1975 },
+          { "name": "Argungu", "lat": 12.7410, "lng": 4.5324 },
+          { "name": "Yauri", "lat": 10.7812, "lng": 4.7112 },
+          { "name": "Zuru", "lat": 11.4239, "lng": 5.2341 },
+          { "name": "Jega", "lat": 12.2167, "lng": 4.3833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Birnin Kebbi Main Market", "lat": 12.4510, "lng": 4.1920 },
+          { "name": "Argungu Fishing Hub", "lat": 12.7450, "lng": 4.5300 }
+        ]
+      },
+      {
+        "state": "Kogi",
+        "centerCoordinates": { "lat": 7.8000, "lng": 6.7333 },
+        "lgas": [
+          { "name": "Lokoja", "lat": 7.7969, "lng": 6.7405 },
+          { "name": "Okene", "lat": 7.5503, "lng": 6.2364 },
+          { "name": "Kabba", "lat": 7.8284, "lng": 6.0751 },
+          { "name": "Idah", "lat": 7.1121, "lng": 6.7389 },
+          { "name": "Anyigba", "lat": 7.4833, "lng": 7.1833 },
+          { "name": "Ankpa", "lat": 7.3712, "lng": 7.6324 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Lokoja New Market", "lat": 7.7910, "lng": 6.7450 },
+          { "name": "Anyigba Market Hub", "lat": 7.4850, "lng": 7.1810 }
+        ]
+      },
+      {
+        "state": "Kwara",
+        "centerCoordinates": { "lat": 8.5000, "lng": 4.5000 },
+        "lgas": [
+          { "name": "Ilorin", "lat": 8.4799, "lng": 4.5418 },
+          { "name": "Offa", "lat": 8.1394, "lng": 4.7214 },
+          { "name": "Omu-Aran", "lat": 8.1384, "lng": 5.1012 },
+          { "name": "Patigi", "lat": 8.7289, "lng": 5.7584 },
+          { "name": "Lafiagi", "lat": 8.8500, "lng": 5.4167 },
+          { "name": "Kaiama", "lat": 9.6000, "lng": 3.9333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Oja Oba Ilorin", "lat": 8.4810, "lng": 4.5450 },
+          { "name": "Offa Agro Hub", "lat": 8.1420, "lng": 4.7250 }
+        ]
+      },
+      {
+        "state": "Lagos",
+        "centerCoordinates": { "lat": 6.5244, "lng": 3.3792 },
+        "lgas": [
+          { "name": "Ikeja", "lat": 6.6018, "lng": 3.3515 },
+          { "name": "Ikorodu", "lat": 6.6163, "lng": 3.5069 },
+          { "name": "Surulere", "lat": 6.5002, "lng": 3.3572 },
+          { "name": "Lagos Island", "lat": 6.4549, "lng": 3.3958 },
+          { "name": "Ojo", "lat": 6.4500, "lng": 3.1833 },
+          { "name": "Epe", "lat": 6.5833, "lng": 3.9833 },
+          { "name": "Badagry", "lat": 6.4312, "lng": 2.8814 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Mile 12 Market", "lat": 6.6046, "lng": 3.4024 },
+          { "name": "Lekki Hub", "lat": 6.4281, "lng": 3.4219 },
+          { "name": "Ikeja Tech Hub", "lat": 6.5982, "lng": 3.3503 }
+        ]
+      },
+      {
+        "state": "Nasarawa",
+        "centerCoordinates": { "lat": 8.5000, "lng": 8.1667 },
+        "lgas": [
+          { "name": "Lafia", "lat": 8.4904, "lng": 8.5153 },
+          { "name": "Karu", "lat": 9.0033, "lng": 7.6214 },
+          { "name": "Keffi", "lat": 8.8475, "lng": 7.8732 },
+          { "name": "Akwanga", "lat": 8.9084, "lng": 8.4110 },
+          { "name": "Nasarawa", "lat": 8.5412, "lng": 7.7081 },
+          { "name": "Wamba", "lat": 8.9351, "lng": 8.6012 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Lafia Modern Market", "lat": 8.4950, "lng": 8.5110 },
+          { "name": "Karu Gateway Hub", "lat": 9.0080, "lng": 7.6250 }
+        ]
+      },
+      {
+        "state": "Niger",
+        "centerCoordinates": { "lat": 10.0000, "lng": 6.0000 },
+        "lgas": [
+          { "name": "Minna", "lat": 9.6139, "lng": 6.5569 },
+          { "name": "Bida", "lat": 9.0833, "lng": 6.0167 },
+          { "name": "Suleja", "lat": 9.1804, "lng": 7.1812 },
+          { "name": "Kontagora", "lat": 10.3983, "lng": 5.4698 },
+          { "name": "Lapai", "lat": 9.0500, "lng": 6.5667 },
+          { "name": "Mokwa", "lat": 9.2833, "lng": 5.0500 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Minna Central Market", "lat": 9.6110, "lng": 6.5520 },
+          { "name": "Suleja Market Hub", "lat": 9.1850, "lng": 7.1850 }
+        ]
+      },
+      {
+        "state": "Ogun",
+        "centerCoordinates": { "lat": 7.1475, "lng": 3.3483 },
+        "lgas": [
+          { "name": "Abeokuta South", "lat": 7.1434, "lng": 3.3421 },
+          { "name": "Ifo LGA", "lat": 6.8149, "lng": 3.1947 },
+          { "name": "Obafemi Owode", "lat": 6.9535, "lng": 3.5042 },
+          { "name": "Ijebu Ode", "lat": 6.8192, "lng": 3.9167 },
+          { "name": "Sagamu", "lat": 6.8398, "lng": 3.6324 },
+          { "name": "Ota", "lat": 6.6854, "lng": 3.2303 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Abeokuta Market", "lat": 7.1554, "lng": 3.3494 },
+          { "name": "Ifo Hub", "lat": 6.8129, "lng": 3.1912 }
+        ]
+      },
+      {
+        "state": "Ondo",
+        "centerCoordinates": { "lat": 7.2500, "lng": 5.1950 },
+        "lgas": [
+          { "name": "Akure", "lat": 7.2500, "lng": 5.1950 },
+          { "name": "Ondo City", "lat": 7.0833, "lng": 4.8333 },
+          { "name": "Owo", "lat": 7.1951, "lng": 5.5843 },
+          { "name": "Okitipupa", "lat": 6.5000, "lng": 4.7833 },
+          { "name": "Ikare Akoko", "lat": 7.5289, "lng": 5.7512 },
+          { "name": "Ore", "lat": 6.7483, "lng": 4.8814 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Oja Oba Akure", "lat": 7.2550, "lng": 5.1900 },
+          { "name": "Ondo Cocoa Market", "lat": 7.0850, "lng": 4.8350 }
+        ]
+      },
+      {
+        "state": "Osun",
+        "centerCoordinates": { "lat": 7.5000, "lng": 4.5000 },
+        "lgas": [
+          { "name": "Osogbo", "lat": 7.7827, "lng": 4.5612 },
+          { "name": "Ile-Ife", "lat": 7.4667, "lng": 4.5667 },
+          { "name": "Ilesa", "lat": 7.6294, "lng": 4.7410 },
+          { "name": "Ede", "lat": 7.7333, "lng": 4.4333 },
+          { "name": "Ila Orangun", "lat": 8.0167, "lng": 4.9000 },
+          { "name": "Ikire", "lat": 7.3594, "lng": 4.1884 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Osogbo Central Market", "lat": 7.7850, "lng": 4.5650 },
+          { "name": "Ife Agricultural Hub", "lat": 7.4610, "lng": 4.5610 }
+        ]
+      },
+      {
+        "state": "Oyo",
+        "centerCoordinates": { "lat": 8.0000, "lng": 4.0000 },
+        "lgas": [
+          { "name": "Ibadan", "lat": 7.3775, "lng": 3.9470 },
+          { "name": "Ogbomosho", "lat": 8.1333, "lng": 4.2500 },
+          { "name": "Oyo", "lat": 7.8510, "lng": 3.9312 },
+          { "name": "Iseyin", "lat": 7.9815, "lng": 3.5912 },
+          { "name": "Shaki", "lat": 8.6667, "lng": 3.3833 },
+          { "name": "Eruwa", "lat": 7.4333, "lng": 3.4333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Bodija Market Ibadan", "lat": 7.3810, "lng": 3.9510 },
+          { "name": "Ogbomosho Mango Hub", "lat": 8.1350, "lng": 4.2550 }
+        ]
+      },
+      {
+        "state": "Plateau",
+        "centerCoordinates": { "lat": 9.2500, "lng": 9.7500 },
+        "lgas": [
+          { "name": "Jos", "lat": 9.8965, "lng": 8.8919 },
+          { "name": "Bukuru", "lat": 9.7915, "lng": 8.8512 },
+          { "name": "Pankshin", "lat": 9.3333, "lng": 9.4500 },
+          { "name": "Shendam", "lat": 8.8833, "lng": 9.5000 },
+          { "name": "Barkin Ladi", "lat": 9.5333, "lng": 8.9000 },
+          { "name": "Mangu", "lat": 9.5167, "lng": 9.1000 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Jos Main Terminal Market", "lat": 9.8980, "lng": 8.8950 },
+          { "name": "Bukuru Potato Hub", "lat": 9.7950, "lng": 8.8550 }
+        ]
+      },
+      {
+        "state": "Rivers",
+        "centerCoordinates": { "lat": 4.8156, "lng": 7.0498 },
+        "lgas": [
+          { "name": "Port Harcourt", "lat": 4.8156, "lng": 7.0498 },
+          { "name": "Obio-Akpor", "lat": 4.8436, "lng": 6.9856 },
+          { "name": "Bonny", "lat": 4.4333, "lng": 7.1667 },
+          { "name": "Okrika", "lat": 4.7410, "lng": 7.0829 },
+          { "name": "Onne", "lat": 4.7214, "lng": 7.1512 },
+          { "name": "Ahoada", "lat": 5.0815, "lng": 6.6498 },
+          { "name": "Bori", "lat": 4.6732, "lng": 7.3614 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Oil Mill Market", "lat": 4.8481, "lng": 7.0543 },
+          { "name": "Mile 1 Market", "lat": 4.7925, "lng": 7.0094 }
+        ]
+      },
+      {
+        "state": "Sokoto",
+        "centerCoordinates": { "lat": 13.0622, "lng": 5.2333 },
+        "lgas": [
+          { "name": "Sokoto", "lat": 13.0622, "lng": 5.2333 },
+          { "name": "Gwadabawa", "lat": 13.4350, "lng": 5.2503 },
+          { "name": "Tambuwal", "lat": 12.4012, "lng": 4.8415 },
+          { "name": "Wurno", "lat": 13.2884, "lng": 5.4192 },
+          { "name": "Bodinga", "lat": 12.9167, "lng": 5.1333 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Sokoto Central Market", "lat": 13.0650, "lng": 5.2350 },
+          { "name": "Tambuwal Onion Market", "lat": 12.4050, "lng": 4.8450 }
+        ]
+      },
+      {
+        "state": "Taraba",
+        "centerCoordinates": { "lat": 8.0000, "lng": 10.5000 },
+        "lgas": [
+          { "name": "Jalingo", "lat": 8.8922, "lng": 11.3612 },
+          { "name": "Wukari", "lat": 7.8503, "lng": 9.7824 },
+          { "name": "Bali", "lat": 7.8633, "lng": 10.9667 },
+          { "name": "Gembu", "lat": 6.7167, "lng": 11.1500 },
+          { "name": "Mutum Biyu", "lat": 8.4333, "lng": 10.7667 },
+          { "name": "Serti", "lat": 7.4833, "lng": 11.3833 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Jalingo Modern Market", "lat": 8.8950, "lng": 11.3650 },
+          { "name": "Wukari Regional Hub", "lat": 7.8550, "lng": 9.7850 }
+        ]
+      },
+      {
+        "state": "Yobe",
+        "centerCoordinates": { "lat": 12.0000, "lng": 11.5000 },
+        "lgas": [
+          { "name": "Damaturu", "lat": 11.7470, "lng": 11.9660 },
+          { "name": "Gashua", "lat": 12.8710, "lng": 11.0429 },
+          { "name": "Potiskum", "lat": 11.7081, "lng": 11.0814 },
+          { "name": "Nguru", "lat": 12.8789, "lng": 10.4549 },
+          { "name": "Geidam", "lat": 12.8943, "lng": 11.9214 },
+          { "name": "Bade", "lat": 12.8584, "lng": 10.9612 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Damaturu Central Market", "lat": 11.7490, "lng": 11.9610 },
+          { "name": "Potiskum Livestock Hub", "lat": 11.7050, "lng": 11.0850 }
+        ]
+      },
+      {
+        "state": "Zamfara",
+        "centerCoordinates": { "lat": 12.1667, "lng": 6.2500 },
+        "lgas": [
+          { "name": "Gusau", "lat": 12.1628, "lng": 6.6614 },
+          { "name": "Kaura Namoda", "lat": 12.5897, "lng": 6.5812 },
+          { "name": "Talata Mafara", "lat": 12.5644, "lng": 6.0612 },
+          { "name": "Anka", "lat": 12.1121, "lng": 5.9249 },
+          { "name": "Maru", "lat": 12.0167, "lng": 6.4000 }
+        ],
+        "cities_and_hubs": [
+          { "name": "Gusau Central Market", "lat": 12.1650, "lng": 6.6650 },
+          { "name": "Kaura Namoda Hub", "lat": 12.5850, "lng": 6.5850 }
+        ]
+      }
+    ]
+  }
+]
