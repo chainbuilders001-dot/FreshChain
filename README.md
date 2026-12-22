@@ -226,5 +226,5 @@ The goal is to create a platform that can grow beyond its prototype stage into a
 
 **FreshChain**
 
-*Connecting the Fresh Produce Ecosystem Through Technology.*
+*Building the future of food in Africa.*
 
