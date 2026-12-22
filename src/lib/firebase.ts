@@ -4,9 +4,16 @@ import { getFirestore, doc, getDocFromServer } from 'firebase/firestore';
 import { getDatabase } from 'firebase/database';
 import firebaseConfig from '../../firebase-applet-config.json';
 
+const appletConfig = firebaseConfig as typeof firebaseConfig & { apiKey?: string };
+const apiKey = ((import.meta as any).env?.VITE_FIREBASE_API_KEY || appletConfig.apiKey || '').trim();
+
+if (!apiKey) {
+  throw new Error('Firebase API key is missing. Set VITE_FIREBASE_API_KEY or add apiKey to firebase-applet-config.json.');
+}
+
 const firebaseAppConfig = {
   ...firebaseConfig,
-  apiKey: (import.meta as any).env?.VITE_FIREBASE_API_KEY || '',
+  apiKey,
 };
 const app = initializeApp(firebaseAppConfig);
 export const db = getFirestore(app, firebaseConfig.firestoreDatabaseId); /* CRITICAL: The app will break without this line */
